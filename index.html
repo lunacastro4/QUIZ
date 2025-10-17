@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz da Sorte 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen" class="screen active">
+    <h1>Quiz da Sorte 💕</h1>
+    <input type="text" id="username" placeholder="Seu nome">
+    <input type="password" id="password" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+    <p>Não tem conta? <a href="#" onclick="showRegister()">Cadastre-se</a></p>
+  </div>
+
+  <div id="register-screen" class="screen">
+    <h1>Cadastro 💫</h1>
+    <input type="text" id="newUsername" placeholder="Crie um nome">
+    <input type="password" id="newPassword" placeholder="Crie uma senha">
+    <button onclick="register()">Cadastrar</button>
+    <p>Já tem conta? <a href="#" onclick="showLogin()">Entrar</a></p>
+  </div>
+
+  <div id="menu-screen" class="screen">
+    <h1>Bem-vinda, <span id="playerName"></span>! 💐</h1>
+    <button onclick="showHowToPlay()">Como jogar 🎀</button>
+    <button onclick="startGame()">Jogar 🎲</button>
+    <button onclick="showRanking()">Ranking 🏆</button>
+    <button onclick="logout()">Sair 🚪</button>
+  </div>
+
+  <div id="howto-screen" class="screen">
+    <h2>Como Jogar 🌸</h2>
+    <p>Pressione o botão <b>"Sortear Pergunta"</b> para receber uma questão aleatória.</p>
+    <p>Responda corretamente e ganhe pontos! Quem tiver mais pontos aparece no topo do ranking. 🌟</p>
+    <button onclick="backToMenu()">Voltar</button>
+  </div>
+
+  <div id="game-screen" class="screen">
+    <h2>Quiz da Sorte 🎀</h2>
+    <div id="question-area">Clique em "Sortear Pergunta"!</div>
+    <button id="draw-btn" onclick="drawQuestion()">Sortear Pergunta 🍀</button>
+    <div id="answers"></div>
+    <button onclick="backToMenu()">Voltar</button>
+  </div>
+
+  <div id="ranking-screen" class="screen">
+    <h2>Ranking Global 🏆</h2>
+    <ol id="ranking-list"></ol>
+    <button onclick="backToMenu()">Voltar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
